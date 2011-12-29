@@ -2,7 +2,7 @@
 
 **Widget margin** for 13 and below: 5dp (because we have about 3dp shadow)
 
-[Android Developers Documentation](https://developer.android.com/guide/practices/ui_guidelines/widget_design.html)
+[Android Developer Documentation](https://developer.android.com/guide/practices/ui_guidelines/widget_design.html)
 
 ## Middle and Huge
 **Horizontally**: 8dp (left padding) + 3dp (right padding) + 30dp (buttons) + 2*5dp (buttons padding)
