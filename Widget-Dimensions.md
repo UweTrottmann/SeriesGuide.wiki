@@ -1,5 +1,7 @@
 294dp is the **biggest possible dimension** (4 cells) vertically and horizontally.
 
+[Android Developers Documentation](https://developer.android.com/guide/practices/ui_guidelines/widget_design.html)
+
 ## Middle and Huge
 **Horizontally**: 8dp (left padding) + 3dp (right padding)
 
