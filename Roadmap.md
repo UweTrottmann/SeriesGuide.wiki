@@ -10,6 +10,11 @@ Using the beta version unlocks the upgrade as well.
 ### Gradle build
 Change folder hierarchies, create gradle build files. Make sure we have proper dependency management, currently it is unclear which versions of an Android library a certain commit does use.
 
+### Updates using SyncAdapter
+Experiments in **syncadapter** branch.
+
+Use a SyncAdapter to download show information. Supports automatic periodic background updates, manual syncing. Issues: trakt activity should be queried more often, maybe separate that or trigger manual syncs on app launch (at most every 15mins or so as we do right now).
+
 ### Google AppEngine Backend
 Experiments in **endpoints** branch.
 
