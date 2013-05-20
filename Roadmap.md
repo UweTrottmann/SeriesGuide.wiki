@@ -1,8 +1,11 @@
 Anything on this page is speculative and may change anytime. Discuss on the [Community page](https://plus.google.com/u/0/communities/103447253937737054097).
 
 ### X Upgrade via In-App Billing
+Development has started in the **one-app** branch.
+
 Deprecate the X version, make features available through In-App billing.
 Convert X version to a key which unlocks the In-App purchase.
+Using the beta version unlocks the upgrade as well.
 
 ### Gradle build
 Change folder hierarchies, create gradle build files. Make sure we have proper dependency management, currently it is unclear which versions of an Android library a certain commit does use.
