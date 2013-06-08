@@ -6,7 +6,7 @@ To get into the new beta program there is now some more effort required:
 2. Now visit [the testing program](https://play.google.com/apps/testing/com.battlelancer.seriesguide) page and follow the instructions there. If you ever want to leave the beta program, simply return to that page and choose the appropriate option.
 3. Finally, visit the [Google Play store](https://play.google.com/store/apps/details?id=com.battlelancer.seriesguide) to update to the latest beta version.
 
-To provide feedback on the beta, [post to the community](https://plus.google.com/communities/103447253937737054097) or submit [issue](https://github.com/UweTrottmann/SeriesGuide/issues/new) reports or [feature requests](https://seriesguide.uservoice.com/).
+To **provide feedback** on the beta, [post to the community](https://plus.google.com/communities/103447253937737054097) or submit [issue](https://github.com/UweTrottmann/SeriesGuide/issues/new) reports or [feature requests](https://seriesguide.uservoice.com/).
 
 ### What is different?
 The new beta is not a separate app like before, it is the regular free version of SeriesGuide. This means you will **NOT have access to the X features**, they will be restricted to supporting users.
