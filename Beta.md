@@ -1,6 +1,6 @@
 _Information about how to participate in the (new) SeriesGuide beta program._
 
-To get into the new beta program there is now some more effort needed:
+To get into the new beta program there is now some more effort required:
 
 1. First, join the [SeriesGuide community](https://plus.google.com/communities/103447253937737054097) on Google+. Only members of this community can access the page in the next step.
 2. Now visit [this Google Play page](https://play.google.com/apps/testing/com.battlelancer.seriesguide) and follow the instructions there. If you ever want to leave the beta program, simply return to that page and choose the appropriate option.
