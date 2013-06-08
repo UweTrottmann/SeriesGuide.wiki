@@ -8,9 +8,15 @@ To get into the new beta program there is now some more effort needed:
 
 To provide feedback on the beta, [post to the community](https://plus.google.com/communities/103447253937737054097) or submit [issue](https://github.com/UweTrottmann/SeriesGuide/issues/new) reports or [feature requests](https://seriesguide.uservoice.com/).
 
-## What is different?
-The new beta is not a separate app like before, it is the regular free version of SeriesGuide. This means you will NOT have access to the X features by default.
-You can get access to them if you have SeriesGuide X installed or you do purchase the new X upgrade (still experimental!) inside the app.
+### What is different?
+The new beta is not a separate app like before, it is the regular free version of SeriesGuide. This means you will **NOT have access to the X features**, they will be restricted to supporting users.
 
-## What will happen to the old beta app?
-For some time the old beta app will remain in the Play store until I can be confident that most of you could switch. Then it will get removed from the Play store at some point.
+To get them:
+* Install SeriesGuide X (works like a key).
+
+_or_
+
+* Purchase the X Upgrade (still experimental!) inside the app.
+
+### What will happen to the old beta app?
+SeriesGuide beta will remain in the Play store until I can be confident that most of you could switch.
