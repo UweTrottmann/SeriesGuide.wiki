@@ -8,6 +8,8 @@ To get into the new beta program there is now some more effort required:
 
 To **provide feedback** on the beta, [post to the community](https://plus.google.com/communities/103447253937737054097) or submit [issue](https://github.com/UweTrottmann/SeriesGuide/issues/new) reports or [feature requests](https://seriesguide.uservoice.com/).
 
+***
+
 ### What is different?
 The new beta is not a separate app like before, it is the regular free version of SeriesGuide. This means you will **NOT have access to the X features**, they will be restricted to supporting users.
 
