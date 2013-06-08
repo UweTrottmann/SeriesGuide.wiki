@@ -10,23 +10,27 @@ To **provide feedback** on the beta, [post to the community](https://plus.google
 
 ***
 
+#### What is different?
+The new beta is not a separate app like before, it is the regular free version of SeriesGuide. This means you will **NOT have access to the X features**, they will be restricted to supporting users. To get them:
+* Purchase the X Upgrade (still experimental!) inside the app.
+
+_or_
+* Install SeriesGuide X (works like a key).
+
+#### How do I purchase the in-app upgrade?
+1. From the show list, touch **Menu** ![Menu dots.](http://seriesgui.de/images/optionsmenu.png).
+2. Touch **Settings**.
+3. Touch **Services**.
+4. Touch **Get X Upgrade** and try it out!
+
 #### How do I migrate my shows from SeriesGuide beta?
 In SeriesGuide beta:
 
-1. From the show list, touch Menu ![Menu dots.](http://seriesgui.de/images/optionsmenu.png).
-2. Touch Settings.
-3. Touch Advanced.
-4. Touch Backup/Restore and follow the given instructions to create a backup.
-5. Switch to SeriesGuide and repeat those steps, but choose Restore instead.
-
-#### What is different?
-The new beta is not a separate app like before, it is the regular free version of SeriesGuide. This means you will **NOT have access to the X features**, they will be restricted to supporting users.
-
-To get them:
-* Install SeriesGuide X (works like a key).
-
-_or_
-* Purchase the X Upgrade (still experimental!) inside the app.
+1. From the show list, touch **Menu** ![Menu dots.](http://seriesgui.de/images/optionsmenu.png).
+2. Touch **Settings**.
+3. Touch **Advanced**.
+4. Touch **Backup/Restore** and follow the given instructions to create a backup.
+5. Switch to SeriesGuide and repeat those steps, but choose **Restore** instead.
 
 #### What will happen to the old beta app?
 SeriesGuide beta will remain in the Play store until I can be confident that most of you could switch.
