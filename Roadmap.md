@@ -1,7 +1,7 @@
 Anything on this page is speculative and may change anytime. Discuss on the [Community page](https://plus.google.com/u/0/communities/103447253937737054097).
 
 ### X Upgrade via In-App Billing
-Development has started in the **one-app** branch.
+**[Merged, in Beta]** Development has started in the **one-app** branch.
 
 Deprecate the X version, make features available through In-App billing.
 Convert X version to a key which unlocks the In-App purchase.
@@ -11,7 +11,7 @@ Using the beta version unlocks the upgrade as well.
 Change folder hierarchies, create gradle build files. Make sure we have proper dependency management, currently it is unclear which versions of an Android library a certain commit does use.
 
 ### Updates using SyncAdapter
-Experiments in **syncadapter** branch.
+**[Merged, in Beta]** Experiments in **syncadapter** branch.
 
 Use a SyncAdapter to download show information. Supports automatic periodic background updates, manual syncing. Issues: trakt activity should be queried more often, maybe separate that or trigger manual syncs on app launch (at most every 15mins or so as we do right now).
 
@@ -35,6 +35,6 @@ Experiments in **picasso** and **volley** branches.
 The current ImageDownloader used does not properly do disk caching (e.g. it will not clean up old files, this has to be done manually). Look into using [Picasso](square.github.io/picasso/), [Volley](https://android.googlesource.com/platform/frameworks/volley) or a similar external library. Picasso looks like the best bet, however it does not support setting alpha on drawables right now.
 
 ### Backup Tool improvements
-* Better progress reporting
+* **[In Beta]** Better progress reporting
 * Choose backup folder
 * Choose restore file
