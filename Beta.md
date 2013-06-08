@@ -10,6 +10,15 @@ To **provide feedback** on the beta, [post to the community](https://plus.google
 
 ***
 
+#### How do I migrate my shows from SeriesGuide beta?
+In SeriesGuide beta:
+
+1. From the show list, touch Menu ![Menu dots.](http://seriesgui.de/images/optionsmenu.png).
+2. Touch Settings.
+3. Touch Advanced.
+4. Touch Backup/Restore and follow the given instructions to create a backup.
+5. Switch to SeriesGuide and repeat those steps, but choose Restore instead.
+
 #### What is different?
 The new beta is not a separate app like before, it is the regular free version of SeriesGuide. This means you will **NOT have access to the X features**, they will be restricted to supporting users.
 
