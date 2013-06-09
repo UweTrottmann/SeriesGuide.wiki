@@ -11,7 +11,7 @@ To **provide feedback** on the beta, [post to the community](https://plus.google
 ***
 
 #### What is different?
-The new beta is not a separate app like before, it is the regular free version of SeriesGuide. This means you will **NOT have access to the X features**, they will be restricted to supporting users. To get them:
+The new beta is not a separate app like before, it is the regular free version of SeriesGuide. This means you will **NOT have access to the X features** by default, they will be restricted to supporting users. To get them:
 * Purchase the X Upgrade (still experimental!) inside the app.
 
 _or_
