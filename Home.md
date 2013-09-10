@@ -1,3 +1,3 @@
 Welcome to the SeriesGuide wiki!
 
-[[Roadmap]]
+Learn how to join the [[Beta]] program.
