@@ -4,7 +4,7 @@ An extension provides a piece of text and optionally a view intent for media ite
 
 ## Get started
 1. If your Android project is built with Gradle or Maven, add the following dependency:   
-`com.uwetrottmann.seriesguide:seriesguide-api:1.0.+`  
+`com.uwetrottmann.seriesguide:seriesguide-api:1.1.+`  
 For everyone else, an [API jar](https://github.com/UweTrottmann/SeriesGuide/releases) is available.
 2. Create a new class that extends [`SeriesGuideExtension`](http://seriesgui.de/api/reference/com/battlelancer/seriesguide/api/SeriesGuideExtension.html).
 3. Add the required tags to your `AndroidManifest.xml` file. Read the class documentation of [`SeriesGuideExtension`](http://seriesgui.de/api/reference/com/battlelancer/seriesguide/api/SeriesGuideExtension.html) for details.
