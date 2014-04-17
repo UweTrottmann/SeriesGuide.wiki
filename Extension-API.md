@@ -2,7 +2,7 @@ _Learn how to build extensions for SeriesGuide._
 
 An extension provides a piece of text and optionally a view intent for media items (currently only episodes). It might just link to external content (app deep-link, web page, ...) or trigger an action in another app (play, record, ...). Or just display some status information (e.g. "downloaded").
 
-_The Extension API is exclusive to X subscribers and X Pass holders. http://seriesgui.de/whypay Don't like? Email me at uwe AT seriesgui.de._
+_With SeriesGuide 13.1 and up users can add up to two extensions. Adding more is exclusive to X subscribers and X Pass holders. http://seriesgui.de/whypay Don't like? Email me at uwe AT seriesgui.de._
 
 ## Get started
 1. If your Android project is built with Gradle or Maven, add the following dependency:   
