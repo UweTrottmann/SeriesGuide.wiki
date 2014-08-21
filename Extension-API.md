@@ -20,6 +20,10 @@ A [sample extension Android project](https://github.com/UweTrottmann/SeriesGuide
 Take a look at the [API reference documentation](http://seriesgui.de/api/reference).
 
 ## Change log
+
+#### 1.1.1
+- Updated [`Intents`](http://seriesgui.de/api/reference/com/battlelancer/seriesguide/api/Intents.html) helper class to create intents that do not create new tasks.
+
 #### 1.1.0
 - Create [`Intents`](http://seriesgui.de/api/reference/com/battlelancer/seriesguide/api/Intents.html) class to create intents for viewing shows or episodes with SeriesGuide.
 
