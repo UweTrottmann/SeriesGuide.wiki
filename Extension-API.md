@@ -21,11 +21,11 @@ Take a look at the [API reference documentation](http://seriesgui.de/api/referen
 
 ## Change log
 
-#### 1.1.1
+#### 1.1.1 (2014-08-21)
 - Updated [`Intents`](http://seriesgui.de/api/reference/com/battlelancer/seriesguide/api/Intents.html) helper class to create intents that do not create new tasks.
 
-#### 1.1.0
+#### 1.1.0 (2014-04-02)
 - Create [`Intents`](http://seriesgui.de/api/reference/com/battlelancer/seriesguide/api/Intents.html) class to create intents for viewing shows or episodes with SeriesGuide.
 
-#### 1.0.1
+#### 1.0.1 (2014-03-26)
 - Initial release. Extensions can provide actions for episodes.
