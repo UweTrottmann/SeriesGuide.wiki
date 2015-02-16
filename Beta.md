@@ -6,4 +6,4 @@ _Information about how to participate in the SeriesGuide beta program._
 
 _You may not receive an update if there is currently no beta available. Check the [SeriesGuide community](https://plus.google.com/communities/103447253937737054097) for updates._
 
-To **provide feedback** on the beta, [post to the community](https://plus.google.com/communities/103447253937737054097) or submit [issue](https://github.com/UweTrottmann/SeriesGuide/issues/new) reports or [feature requests](https://seriesguide.uservoice.com/).
+To **provide feedback** on the beta, [post to the community](https://plus.google.com/communities/103447253937737054097) or [contact me directly](http://seriesgui.de/help#contact).
