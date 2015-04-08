@@ -12,6 +12,6 @@
 
 **Supported:** no
 
-**Status:** works (tested 2015-04-08)
+**Status:**  works, with minor limitations (tested 2015-04-08)
 
 [Download](https://github.com/UweTrottmann/SeriesGuide/releases/tag/v13.0.3-gb)
