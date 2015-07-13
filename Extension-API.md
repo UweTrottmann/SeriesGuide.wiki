@@ -21,6 +21,9 @@ Take a look at the [API reference documentation](http://seriesgui.de/api/referen
 
 ## Change log
 
+#### 1.2.0 (2015-07-13, released with 24-beta3)
+- Add absolute number to [`Episode`](http://seriesgui.de/api/reference/com/battlelancer/seriesguide/api/Episode.html).
+
 #### 1.1.1 (2014-08-21)
 - Updated [`Intents`](http://seriesgui.de/api/reference/com/battlelancer/seriesguide/api/Intents.html) helper class to create intents that do not create new tasks.
 
