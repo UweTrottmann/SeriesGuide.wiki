@@ -7,7 +7,7 @@ _With SeriesGuide 13.1 and up users can add up to two extensions. Adding more is
 ## Get started
 1. If your Android project is built with Gradle or Maven, add the following dependency:   
 `com.uwetrottmann.seriesguide:seriesguide-api:1.1.+`  
-For everyone else, an [API jar](https://github.com/UweTrottmann/SeriesGuide/releases) is available.
+For everyone else, the [API jar](https://search.maven.org/remote_content?g=com.uwetrottmann.seriesguide&a=seriesguide-api&v=LATEST) is available on Maven Central.
 2. Create a new class that extends [`SeriesGuideExtension`](http://seriesgui.de/api/reference/com/battlelancer/seriesguide/api/SeriesGuideExtension.html).
 3. Add the required tags to your `AndroidManifest.xml` file. Read the class documentation of [`SeriesGuideExtension`](http://seriesgui.de/api/reference/com/battlelancer/seriesguide/api/SeriesGuideExtension.html) for details.
 
