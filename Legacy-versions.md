@@ -5,13 +5,13 @@
 
 **Status:** not working as of August 2015 (trakt.tv legacy interface was turned off)
 
-[Download](https://github.com/UweTrottmann/SeriesGuide/releases/tag/v14.0.5-hc)
+[Download APK](https://github.com/UweTrottmann/SeriesGuide/releases/tag/v14.0.5-hc)
 
 ## Android 2.3
-**Last version:** 13.0.3-gb (2014-08-01)
+**Last version:** 13.1.0-gb (2015-08-27)
 
 **Supported:** no
 
-**Status:** not working as of August 2015 (trakt.tv legacy interface was turned off)
+**Status:** no trakt support, ot
 
-[Download](https://github.com/UweTrottmann/SeriesGuide/releases/tag/v13.0.3-gb)
+[Download from Google Play](https://play.google.com/store/apps/details?id=com.battlelancer.seriesguide)
