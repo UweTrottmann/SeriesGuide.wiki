@@ -3,7 +3,7 @@
 
 **Supported:** no
 
-**Status:** unknown
+**Status:** not working as of August 2015 (trakt.tv legacy interface was turned off)
 
 [Download](https://github.com/UweTrottmann/SeriesGuide/releases/tag/v14.0.5-hc)
 
@@ -12,6 +12,6 @@
 
 **Supported:** no
 
-**Status:**  works, with minor limitations (tested 2015-04-08)
+**Status:** not working as of August 2015 (trakt.tv legacy interface was turned off)
 
 [Download](https://github.com/UweTrottmann/SeriesGuide/releases/tag/v13.0.3-gb)
