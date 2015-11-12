@@ -35,7 +35,7 @@ When importing, not all but a few required values need to be present. SeriesGuid
     "runtime":30,
     "status":"continuing",
     "title":"2 Broke Girls",
-    "trakt_id":123,
+    "trakt_id":123, // only if the show is listed on trakt
     "seasons":[
       {
         "season":0, // 0 for Special Episodes, 1-n regular seasons
