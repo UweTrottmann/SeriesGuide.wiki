@@ -25,6 +25,7 @@ When importing, not all but a few required values need to be present. SeriesGuid
     "last_edited":1430256880, // From TheTVDB, in seconds
     "last_updated":1430296309940,
     "last_watched_episode":5007198, // TheTVDB id of the episode
+    "language":en, // preferred content language to fetch from TheTVDB
     "network":"CBS",
     "overview":"A lot of girls move to New York City to \"make it\".",
     "poster":"posters/248741-6.jpg", // TheTVDB banner path
@@ -34,6 +35,7 @@ When importing, not all but a few required values need to be present. SeriesGuid
     "runtime":30,
     "status":"continuing",
     "title":"2 Broke Girls",
+    "trakt_id":123,
     "seasons":[
       {
         "season":0, // 0 for Special Episodes, 1-n regular seasons
