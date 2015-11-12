@@ -7,7 +7,7 @@ When importing, not all but a few required values need to be present. SeriesGuid
 # Shows
 **File name:** sg-shows-export.json
 
-```json
+```
 [
   {
     "tvdb_id":248741, // TheTVDB show id, required
@@ -63,7 +63,8 @@ When importing, not all but a few required values need to be present. SeriesGuid
             "writers":"Michael Patrick King"
           }
         ]
-      }, ...
+      },
+      ...
     ]
   }
 ]
@@ -72,7 +73,7 @@ When importing, not all but a few required values need to be present. SeriesGuid
 # Lists
 **File name:** sg-lists-export.json
 
-```json
+```
 [  
   {  
     "list_id":"firstlist",
@@ -95,13 +96,14 @@ When importing, not all but a few required values need to be present. SeriesGuid
         "type":"episode"
       }
     ]
-  }, ...
+  },
+  ...
 ]
 ```
 # Movies
 **File name:** sg-movies-export.json
 
-```json
+```
 [
    {  
       "tmdb_id":231576,
