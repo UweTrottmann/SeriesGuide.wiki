@@ -1,3 +1,5 @@
+_Since August 2014, SeriesGuide is available through Google Play or Amazon App Store only on Android 4.0.3 (Ice Cream Sandwich) and up. If you are still running Android 3.x (Honeycomb) or 2.3.x (Gingerbread), you can get a limited version of SeriesGuide here by downloading the Android application package (APK) file._
+
 ## Android 3.0
 **Last version:** 14.1.0-hc (2015-08-27)
 
