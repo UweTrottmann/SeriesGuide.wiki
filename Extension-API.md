@@ -11,7 +11,7 @@ For everyone else, the [API jar](https://search.maven.org/remote_content?g=com.u
 2. Create a new class that extends [`SeriesGuideExtension`](http://seriesgui.de/api/reference/com/battlelancer/seriesguide/api/SeriesGuideExtension.html).
 3. Add the required tags to your `AndroidManifest.xml` file. Read the class documentation of [`SeriesGuideExtension`](http://seriesgui.de/api/reference/com/battlelancer/seriesguide/api/SeriesGuideExtension.html) for details.
 
-Install your extension side-by-side with SeriesGuide and you should be able to add it from the extension customization screen.
+Install your extension side-by-side with SeriesGuide and you should be able to add it from the extension customization screen. The activity of this screen, `ExtensionsConfigurationActivity`, is also exported so you can directly start it if you want to direct users to it.
 
 ## Sample extension
 A [sample extension Android project](https://github.com/UweTrottmann/SeriesGuide-Extension-Example) for Android Studio is available.
