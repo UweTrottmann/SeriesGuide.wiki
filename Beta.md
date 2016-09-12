@@ -1,4 +1,4 @@
-_How to join the SeriesGuide beta program._
+_How to join or leave the SeriesGuide beta program._
 
 Please join the [SeriesGuide community](https://plus.google.com/communities/103447253937737054097) to get infos about and discuss the latest beta releases.
 
