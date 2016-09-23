@@ -2,7 +2,7 @@ _Learn how to build extensions for SeriesGuide._
 
 If enabled in SeriesGuide, an extension can provide an action button shown below an episode or movie.
 
-The button might link to external content (app deep-link, web page, ...) or trigger an action in another app (play, record, ...). Or it can just display some status information (e.g. "downloaded").
+The button might link to external content (app deep-link, web page, ...) or trigger an action in another app (play, record, ...). Or it can just display some status information (e.g. "downloaded"). Have a look at the [available extensions on Google Play](https://play.google.com/store/search?q=SeriesGuide%20Extension&c=apps).
 
 ## Get started
 1. If your Android project is built with Gradle or Maven, add the following dependency:   
