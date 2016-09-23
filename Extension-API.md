@@ -22,8 +22,8 @@ Take a look at the [API reference documentation](http://seriesgui.de/api/referen
 ## Change log
 
 #### 1.3.0 (2016-09-22, supported as of SeriesGuide 33-beta1)
-- Add show release date to [`Episode`](http://seriesgui.de/api/reference/com/battlelancer/seriesguide/api/Episode.html). Formatted as an ISO string, for example: ``.
-- Support for movies. Added an additonal `onRequest` method specific for movie actions. Extensions can choose if to implement episode or movie actions, or both.
+- Add show release date to [`Episode`](http://seriesgui.de/api/reference/com/battlelancer/seriesguide/api/Episode.html). Formatted as an ISO string, for example: `2016-09-22T02:00:00.000Z`.
+- Support for movies. Added [`Movie`](http://seriesgui.de/api/reference/com/battlelancer/seriesguide/api/Movie.html) and an additonal `onRequest` method specific for movie actions. Extensions can choose if to implement episode or movie actions, or both.
 
 #### 1.2.0 (2015-07-13, supported as of SeriesGuide 24-beta3)
 - Add absolute number to [`Episode`](http://seriesgui.de/api/reference/com/battlelancer/seriesguide/api/Episode.html).
