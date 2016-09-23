@@ -1,6 +1,8 @@
 _Learn how to build extensions for SeriesGuide._
 
-An extension provides a piece of text and optionally a view intent for media items (currently only episodes). It might just link to external content (app deep-link, web page, ...) or trigger an action in another app (play, record, ...). Or just display some status information (e.g. "downloaded").
+If enabled in SeriesGuide, an extension can provide an action button shown below an episode or movie.
+
+The button might link to external content (app deep-link, web page, ...) or trigger an action in another app (play, record, ...). Or it can just display some status information (e.g. "downloaded").
 
 ## Get started
 1. If your Android project is built with Gradle or Maven, add the following dependency:   
@@ -15,7 +17,7 @@ Install your extension side-by-side with SeriesGuide. You should be able to add 
 A [sample extension Android project](https://github.com/UweTrottmann/SeriesGuide-Extension-Example) for Android Studio is available.
 
 ## API Reference
-Take a look at the [API reference documentation](http://seriesgui.de/api/reference).
+Take a look at the [API reference documentation](http://seriesgui.de/api/reference) for additional details, for example to add a configuration screen.
 
 ## Change log
 
