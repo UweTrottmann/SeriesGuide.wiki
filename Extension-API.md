@@ -2,16 +2,14 @@ _Learn how to build extensions for SeriesGuide._
 
 An extension provides a piece of text and optionally a view intent for media items (currently only episodes). It might just link to external content (app deep-link, web page, ...) or trigger an action in another app (play, record, ...). Or just display some status information (e.g. "downloaded").
 
-_With SeriesGuide 13.1 and up users can add up to two extensions. Adding more is exclusive to subscribers and X Pass holders. http://seriesgui.de/whypay Don't like? [Contact me](http://seriesgui.de/help#contact)._
-
 ## Get started
 1. If your Android project is built with Gradle or Maven, add the following dependency:   
-`com.uwetrottmann.seriesguide:seriesguide-api:1.2.0`  
+`com.uwetrottmann.seriesguide:seriesguide-api:1.3.0`  
 For everyone else, the [API jar](https://search.maven.org/remote_content?g=com.uwetrottmann.seriesguide&a=seriesguide-api&v=LATEST) is available on Maven Central.
-2. Create a new class that extends [`SeriesGuideExtension`](http://seriesgui.de/api/reference/com/battlelancer/seriesguide/api/SeriesGuideExtension.html).
+2. Create a new class that extends [`SeriesGuideExtension`](http://seriesgui.de/api/reference/com/battlelancer/seriesguide/api/SeriesGuideExtension.html) and implements at least one of the `onRequest` methods.
 3. Add the required tags to your `AndroidManifest.xml` file. Read the class documentation of [`SeriesGuideExtension`](http://seriesgui.de/api/reference/com/battlelancer/seriesguide/api/SeriesGuideExtension.html) for details.
 
-Install your extension side-by-side with SeriesGuide and you should be able to add it from the extension customization screen. The activity of this screen, `ExtensionsConfigurationActivity`, is also exported so you can directly start it if you want to direct users to it.
+Install your extension side-by-side with SeriesGuide. You should be able to add it from the extension customization screen. The activity of this screen, `ExtensionsConfigurationActivity`, is also exported so you can directly start it if you want to direct users to it.
 
 ## Sample extension
 A [sample extension Android project](https://github.com/UweTrottmann/SeriesGuide-Extension-Example) for Android Studio is available.
@@ -21,7 +19,11 @@ Take a look at the [API reference documentation](http://seriesgui.de/api/referen
 
 ## Change log
 
-#### 1.2.0 (2015-07-13, released with 24-beta3)
+#### 1.3.0 (2016-09-22, supported as of SeriesGuide 33-beta1)
+- Add show release date to [`Episode`](http://seriesgui.de/api/reference/com/battlelancer/seriesguide/api/Episode.html). Formatted as an ISO string, for example: ``.
+- Support for movies. Added an additonal `onRequest` method specific for movie actions. Extensions can choose if to implement episode or movie actions, or both.
+
+#### 1.2.0 (2015-07-13, supported as of SeriesGuide 24-beta3)
 - Add absolute number to [`Episode`](http://seriesgui.de/api/reference/com/battlelancer/seriesguide/api/Episode.html).
 
 #### 1.1.1 (2014-08-21)
