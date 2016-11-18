@@ -25,6 +25,7 @@ When importing, not all but a few required values need to be present. SeriesGuid
     "last_edited":1430256880, // From TheTVDB, in seconds
     "last_updated":1430296309940,
     "last_watched_episode":5007198, // TheTVDB id of the episode
+    "last_watched_ms":1430296309940, // used to determine last watched order
     "language":en, // preferred content language to fetch from TheTVDB
     "network":"CBS",
     "overview":"A lot of girls move to New York City to \"make it\".",
