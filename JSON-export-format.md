@@ -28,6 +28,7 @@ When importing, not all but a few required values need to be present. SeriesGuid
     "last_watched_ms":1430296309940, // used to determine last watched order
     "language":en, // preferred content language to fetch from TheTVDB
     "network":"CBS",
+    "notify":true,
     "overview":"A lot of girls move to New York City to \"make it\".",
     "poster":"posters/248741-6.jpg", // TheTVDB banner path
     "rating":7.70957,
