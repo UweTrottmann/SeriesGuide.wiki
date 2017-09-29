@@ -1,9 +1,8 @@
 _How to join or leave the SeriesGuide beta program._
 
-Please join the [SeriesGuide community](https://plus.google.com/communities/103447253937737054097) to get infos about and discuss the latest beta releases. The beta program is **only available on Google Play, not on Amazon App Store.**
+_Note: The beta program is only available on Google Play Store, not on Amazon App Store._
 
-How to join the beta program:
-* Visit [https://play.google.com/apps/testing/com.battlelancer.seriesguide](https://play.google.com/apps/testing/com.battlelancer.seriesguide) and follow the instructions there.
-* If you ever want to leave the beta program, simply return to that page and choose the appropriate option.
+* **Join the beta program** by visiting [https://play.google.com/apps/testing/com.battlelancer.seriesguide](https://play.google.com/apps/testing/com.battlelancer.seriesguide) and follow the instructions there. After a few minutes an update to the latest beta version, if there is currently one, should be available through the Play Store.
+* To **leave the beta program**, simply return to that page and choose the appropriate option. The next update you receive, once released, will be the next stable version.
 
-To **provide feedback** on the beta, [post to the community](https://plus.google.com/communities/103447253937737054097), submit feedback via Google Play or [contact me directly](http://seriesgui.de/help#contact).
+To **learn about and provide feedback on new beta releases**, please [join the SeriesGuide community](https://plus.google.com/communities/103447253937737054097). You can also submit feedback via Google Play or [contact me directly](http://seriesgui.de/help#contact).
