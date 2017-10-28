@@ -7,9 +7,9 @@ The button might link to external content (app deep-link, web page, ...) or trig
 <img src="https://seriesgui.de/images/extensions-600x256.png" width="300" height="128" alt="Extensions examples" />
 
 ## Get started
-1. If your Android project is built with Gradle or Maven, add the following dependency:   
-`com.uwetrottmann.seriesguide:seriesguide-api:1.3.0`  
-For everyone else, the [API jar](https://search.maven.org/remote_content?g=com.uwetrottmann.seriesguide&a=seriesguide-api&v=LATEST) is available on Maven Central.
+1. Add the API dependency to your Android project:   
+`implementation 'com.uwetrottmann.seriesguide:seriesguide-api:1.4.0'`  
+The artifact is published on Maven Central.
 2. Create a new class that extends [`SeriesGuideExtension`](http://seriesgui.de/api/reference/com/battlelancer/seriesguide/api/SeriesGuideExtension.html) and implements at least one of the `onRequest` methods.
 3. Add the required tags to your `AndroidManifest.xml` file. Read the class documentation of [`SeriesGuideExtension`](http://seriesgui.de/api/reference/com/battlelancer/seriesguide/api/SeriesGuideExtension.html) for details.
 
@@ -22,6 +22,11 @@ A [sample extension Android project](https://github.com/UweTrottmann/SeriesGuide
 Take a look at the [API reference documentation](http://seriesgui.de/api/reference) for additional details, for example to add a configuration screen.
 
 ## Change log
+
+<a href="https://search.maven.org/#search%7Cga%7C1%7Cseriesguide-api"><img src="https://img.shields.io/maven-central/v/com.uwetrottmann.seriesguide/seriesguide-api.svg?style=flat-square"></a>
+
+#### 1.4.0 (2017-10-28)
+- Converted the library to an Android library (AAR).
 
 #### 1.3.0 (2016-09-22, supported as of SeriesGuide 33-beta1)
 - Add show release date to [`Episode`](http://seriesgui.de/api/reference/com/battlelancer/seriesguide/api/Episode.html). Formatted as an ISO string, for example: `2016-09-22T02:00:00.000Z`.
