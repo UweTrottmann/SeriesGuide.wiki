@@ -27,9 +27,9 @@ Take a look at the [API reference documentation](https://seriesgui.de/api/refere
 <a href="https://search.maven.org/#search%7Cga%7C1%7Cseriesguide-api"><img src="https://img.shields.io/maven-central/v/com.uwetrottmann.seriesguide/seriesguide-api.svg?style=flat-square"></a>
 
 #### 2.0.0 (2017-11-10, supported as of SeriesGuide 40-beta4)
-- Android O support: extensions must be registered through a `<receiver>` component to work around [background restrictions](https://developer.android.com/about/versions/oreo/background.html#services) introduced for apps targeting SDK 26 (O).
+- Android O support: extensions must be registered through a `<receiver>` component to work around [background restrictions](https://developer.android.com/about/versions/oreo/background.html#services) introduced for apps targeting SDK 26. You can subclass the new [`SeriesGuideExtensionReceiver`](https://seriesgui.de/api/reference/com/battlelancer/seriesguide/api/SeriesGuideExtensionReceiver.html) and register it in your manifest.
 - **Existing extensions will no longer work** and are disabled when updating SeriesGuide as they are registered using a `<service>` component. See [the example project](https://github.com/UweTrottmann/SeriesGuide-Extension-Example) for guidance on how to [create a backwards-compatible extension](https://github.com/UweTrottmann/SeriesGuide-Extension-Example/blob/master/app/src/main/java/com/uwetrottmann/seriesguide/extensionexample/app/ExampleExtension.java) that will work with old and new versions of SeriesGuide.
-- On SDK 25 and lower, the library will add the `WAKE_LOCK` as required by `JobIntentService` that `SeriesGuideExtension` now inherits from.
+- `SeriesGuideExtension` now implements [`JobIntentService`](https://developer.android.com/reference/android/support/v4/app/JobIntentService.html) instead of [`IntentService`](https://developer.android.com/reference/android/app/IntentService.html). Therefore on SDK 25 and lower, the library will add the `WAKE_LOCK` permission required by `JobIntentService`.
 
 #### 1.4.0 (2017-10-28)
 - Converted the library to an Android library (AAR).
