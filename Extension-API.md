@@ -16,8 +16,8 @@ The artifact is published on Maven Central.
 
 Install your extension side-by-side with SeriesGuide. You should be able to add it from the extension customization screen. The activity of this screen, `ExtensionsConfigurationActivity`, is also exported so you can directly start it if you want to direct users to it.
 
-## Sample extension
-A [sample extension Android project](https://github.com/UweTrottmann/SeriesGuide-Extension-Example) for Android Studio is available.
+## Example extension
+An [example extension Android project](https://github.com/UweTrottmann/SeriesGuide-Extension-Example) for Android Studio is available.
 
 ## API Reference
 Take a look at the [API reference documentation](https://seriesgui.de/api/reference) for additional details, for example to add a configuration screen.
