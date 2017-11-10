@@ -14,7 +14,7 @@ The artifact is published on Maven Central.
 3. Create a new class that extends [`SeriesGuideExtensionReceiver`](https://seriesgui.de/api/reference/com/battlelancer/seriesguide/api/SeriesGuideExtensionReceiver.html).
 4. Add the required tags to your `AndroidManifest.xml` file. Read the class documentation of [`SeriesGuideExtension`](https://seriesgui.de/api/reference/com/battlelancer/seriesguide/api/SeriesGuideExtension.html) for details.
 
-Install your extension side-by-side with SeriesGuide. You should be able to add it from the extension customization screen. The activity of this screen, `ExtensionsConfigurationActivity`, is also exported so you can directly start it if you want to direct users to it.
+Install your extension side-by-side with SeriesGuide. You should be able to add it from the extension customization screen. The activity of this screen, `com.battlelancer.seriesguide.extensions.ExtensionsConfigurationActivity`, is also exported so you can directly start it if you want to direct users to it.
 
 ## Example extension
 An [example extension Android project](https://github.com/UweTrottmann/SeriesGuide-Extension-Example) for Android Studio is available.
