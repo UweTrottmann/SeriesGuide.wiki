@@ -26,6 +26,10 @@ Take a look at the [API reference documentation](https://seriesgui.de/api/refere
 
 <a href="https://search.maven.org/#search%7Cga%7C1%7Cseriesguide-api"><img src="https://img.shields.io/maven-central/v/com.uwetrottmann.seriesguide/seriesguide-api.svg?style=flat-square"></a>
 
+#### 2.0.3 (2017-11-30, supported as of SeriesGuide 40-beta6)
+- Restored backwards compatibility (SeriesGuide 39 and lower) by sending version when requesting an action.
+- Until your extension is updated its actions will not be displayed in SeriesGuide. It will stay enabled though.
+
 #### 2.0.2 (2017-11-23, supported as of SeriesGuide 40-beta5)
 - Extensions now publish actions via `sendBroadcast(Intent)` instead of `startService(Intent)`. This is to handle an edge case where SeriesGuide was idle and the extension would crash when publishing an action on Android O.
 - Until your extension is updated its actions will not be displayed in SeriesGuide. It will stay enabled though.
