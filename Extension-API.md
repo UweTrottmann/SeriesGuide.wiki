@@ -26,15 +26,15 @@ Take a look at the [API reference documentation](https://seriesgui.de/api/refere
 
 <a href="https://search.maven.org/#search%7Cga%7C1%7Cseriesguide-api"><img src="https://img.shields.io/maven-central/v/com.uwetrottmann.seriesguide/seriesguide-api.svg?style=flat-square"></a>
 
-#### 2.0.3 (2017-11-30, supported as of SeriesGuide 40-beta6)
+#### 2.0.3 (2017-11-30, required as of SeriesGuide 40-beta6)
 - Restored backwards compatibility (SeriesGuide 39 and lower) by sending version when requesting an action.
 - Until your extension is updated its actions will not be displayed in SeriesGuide. It will stay enabled though.
 
-#### 2.0.2 (2017-11-23, supported as of SeriesGuide 40-beta5)
+#### 2.0.2 (2017-11-23, required as of SeriesGuide 40-beta5)
 - Extensions now publish actions via `sendBroadcast(Intent)` instead of `startService(Intent)`. This is to handle an edge case where SeriesGuide was idle and the extension would crash when publishing an action on Android O.
 - Until your extension is updated its actions will not be displayed in SeriesGuide. It will stay enabled though.
 
-#### 2.0.0 (2017-11-10, supported as of SeriesGuide 40-beta4)
+#### 2.0.0 (2017-11-10, required as of SeriesGuide 40-beta4)
 - **Extensions must now be registered through a `<receiver>` component instead of a  `<service>`.** This is required to work around [background restrictions](https://developer.android.com/about/versions/oreo/background.html#services) introduced for apps targeting SDK 26. You can subclass the new [`SeriesGuideExtensionReceiver`](https://seriesgui.de/api/reference/com/battlelancer/seriesguide/api/SeriesGuideExtensionReceiver.html) and copy the properties of your existing `<service>` component in your manifest to the new `<receiver>` tag.
 - **[`SeriesGuideExtension`](https://seriesgui.de/api/reference/com/battlelancer/seriesguide/api/SeriesGuideExtension.html) now implements [`JobIntentService`](https://developer.android.com/reference/android/support/v4/app/JobIntentService.html) instead of [`IntentService`](https://developer.android.com/reference/android/app/IntentService.html).** This requires your subclass to be exported and given the `BIND_JOB_SERVICE` permission in your manifest. In addition, on SDK 25 and lower the library will add the `WAKE_LOCK` permission required by `JobIntentService` to your manifest.
 - **Existing extensions will be disabled when updating to SeriesGuide 40.** They can be enabled again by the user (assuming they have been updated as stated above).
