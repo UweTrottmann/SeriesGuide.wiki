@@ -8,7 +8,7 @@ The button might link to external content (app deep-link, web page, ...) or trig
 
 ## Get started
 1. Add the API dependency to your Android project:   
-`implementation 'com.uwetrottmann.seriesguide:seriesguide-api:2.0.2'`  
+`implementation 'com.uwetrottmann.seriesguide:seriesguide-api:2.0.3'`  
 The artifact is published on Maven Central.
 2. Create a new class that extends [`SeriesGuideExtension`](https://seriesgui.de/api/reference/com/battlelancer/seriesguide/api/SeriesGuideExtension.html) and implements at least one of the `onRequest` methods.
 3. Create a new class that extends [`SeriesGuideExtensionReceiver`](https://seriesgui.de/api/reference/com/battlelancer/seriesguide/api/SeriesGuideExtensionReceiver.html).
