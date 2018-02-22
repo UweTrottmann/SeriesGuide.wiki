@@ -4,8 +4,6 @@ The actual exported JSON is written without indents and comments to save space a
 
 When importing, not all but a few required values need to be present. SeriesGuide will in most cases fill in missing values on the next update.
 
-**The constants and their valid values referenced in the comments below can be found in [SeriesGuideContract](https://github.com/UweTrottmann/SeriesGuide/blob/dev/SeriesGuide/src/main/java/com/battlelancer/seriesguide/provider/SeriesGuideContract.java).**
-
 # Shows
 **File name:** sg-shows-export.json
 
