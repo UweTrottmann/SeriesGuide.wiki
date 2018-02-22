@@ -4,6 +4,8 @@ The actual exported JSON is written without indents and comments to save space a
 
 When importing, not all but a few required values need to be present. SeriesGuide will in most cases fill in missing values on the next update.
 
+**The constants and their valid values referenced in the comments below can be found in [SeriesGuideContract](https://github.com/UweTrottmann/SeriesGuide/blob/dev/SeriesGuide/src/main/java/com/battlelancer/seriesguide/provider/SeriesGuideContract.java).**
+
 # Shows
 **File name:** sg-shows-export.json
 
@@ -11,22 +13,21 @@ When importing, not all but a few required values need to be present. SeriesGuid
 [
   {
     "tvdb_id":248741, // TheTVDB show id, required
-    "country":"us", // ISO 3166-1 alpha-2 two letter country code
+    "country":"us", // two letter ISO 3166-1 alpha-2 country code
     "release_time":2000, // Encoded 24 hour local time (hhmm)
     "release_timezone":"America/New_York", // tz database name (Olson)
-    "release_weekday":1, // See org.joda.time.DateTimeConstants
-    "actors":"|Beth Behrs|Kat Dennings|",
+    "release_weekday":1, // Local release week day (1-7, 0 if daily, -1 if unknown)
     "content_rating":"TV-14",
     "favorite":false,
-    "first_aired":"2011-09-20T00:00:00.000Z",
+    "first_aired":"2011-09-20T00:00:00.000Z", // ISO 8601 datetime string
     "genres":"|Comedy|",
     "hidden":false,
     "imdb_id":"tt1845307",
-    "last_edited":1430256880, // From TheTVDB, in seconds
-    "last_updated":1430296309940,
+    "last_edited":1430256880, // last time show was edited on TheTVDB, in seconds
+    "last_updated":1430296309940, // last time show was updated, in ms
     "last_watched_episode":5007198, // TheTVDB id of the episode
     "last_watched_ms":1430296309940, // used to determine last watched order
-    "language":en, // preferred content language to fetch from TheTVDB
+    "language":en, // translation to fetch from TheTVDB, two letter ISO 639-1 format
     "network":"CBS",
     "notify":true,
     "overview":"A lot of girls move to New York City to \"make it\".",
