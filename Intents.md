@@ -2,7 +2,7 @@ You can send an Intent to SeriesGuide to view a show or an episode.
 
 Note: These values can be found in the [Intents.java file](https://github.com/UweTrottmann/SeriesGuide/blob/dev/api/src/main/java/com/battlelancer/seriesguide/api/Intents.java).
 
-## View a show Intent
+## Intent to view a show
 | Intent | Value                                                                   |
 | ------ | ----------------------------------------------------------------------- |
 | Action | `com.battlelancer.seriesguide.api.action.VIEW_SHOW`                     |
@@ -10,7 +10,7 @@ Note: These values can be found in the [Intents.java file](https://github.com/Uw
 
 When used with Tasker, the extra is specified as `show_tvdbid:123456`.
 
-## View an episode Intent
+## Intent to view an episode
 
 | Intent | Value                                                                         |
 | ------ | ----------------------------------------------------------------------------- |
