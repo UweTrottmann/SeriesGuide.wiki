@@ -116,7 +116,8 @@ When importing, not all but a few required values need to be present. SeriesGuid
       "runtime_min":120,
       "in_collection":false,
       "in_watchlist":true,
-      "watched":false
+      "watched":false,
+      "last_updated_ms":1529662832843
    },
    ...
 ]
