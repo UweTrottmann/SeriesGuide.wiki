@@ -1,3 +1,5 @@
+Visit the [website](https://seriesgui.de).
+
 Join the [[Beta]] program.
 
 Build an [extension](Extension-API) with the SeriesGuide Extension API.
