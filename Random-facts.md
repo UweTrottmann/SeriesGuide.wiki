@@ -17,7 +17,14 @@ Date:   Sat Jul 23 18:02:28 2011 +0200
     java.lang.NullPointerException, Source method TheTVDB.fetchArt())
 ```
 
-The **first contributor** [was Jake Wharton](https://github.com/UweTrottmann/SeriesGuide/commit/a7f18686abb09712f5ff72999aa486afbf02f531).
+The **first contributed commit** was from Jake Wharton.
+```
+commit a7f18686abb09712f5ff72999aa486afbf02f531
+Author: Jake Wharton
+Date:   Tue Jul 26 11:55:37 2011 -0400
+
+    Add preference toggle for showing only episodes which occur in a season (i.e., are not specials) for the "next" field.
+```
 
 The SeriesGuide code was **originally hosted** on [Google Code](http://code.google.com/).
 
