@@ -1,7 +1,10 @@
 **First commit**
 ```
+commit febe4370deac71e9545823b0eb6fe9631ee77fad
+Author: Uwe Trottmann
 Date:   Sun Jul 3 12:31:21 2011 +0200
-Import project files of SeriesGuide and ActionBarSherlock.
+
+    Import project files of SeriesGuide and ActionBarSherlock.
 ```
 
 The **first contributor** [was Jake Wharton](https://github.com/UweTrottmann/SeriesGuide/commit/a7f18686abb09712f5ff72999aa486afbf02f531).
