@@ -1,4 +1,4 @@
-## Android 4.4, 4.3, 4.2, 4.0.3
+## Android 4.4, 4.3, 4.2, 4.1, 4.0.3
 **Latest version:** 46.2-k (2019-02-22)
 
 **Available on Google Play:** yes
