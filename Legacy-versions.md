@@ -1,9 +1,19 @@
+## Android 4.4 and older
+**Latest version:** 46.2-k (2019-02-22)
+
+**Available on Google Play:** yes
+
+[Get the APK](https://github.com/UweTrottmann/SeriesGuide/releases/tag/v46.2-k)
+
+## Android 3.0 and older
 _Since August 2014, SeriesGuide is available through Google Play or Amazon App Store only on Android 4.0.3 (Ice Cream Sandwich) and up. If you are still running Android 3.x (Honeycomb) or 2.3.x (Gingerbread), you can get a limited version of SeriesGuide here by downloading the Android application package (APK) file._
 
-_**Note: these versions will stop working around October 2017 as TheTVDB is plannning to shut down their old API.**_
+_**Note: these versions will stop working in the near future as TheTVDB is plannning to shut down their old API.**_
 
-## Android 3.0
+### Android 3.0
 **Latest version:** 14.1.0-hc (2015-08-27)
+
+**Available on Google Play:** no
 
 **Supported:** no (since August 2014)
 
@@ -11,8 +21,10 @@ _**Note: these versions will stop working around October 2017 as TheTVDB is plan
 
 [Get the APK](https://github.com/UweTrottmann/SeriesGuide/releases/tag/v14.1.0-hc)
 
-## Android 2.3
+### Android 2.3
 **Latest version:** 13.1.0-gb (2015-08-27)
+
+**Available on Google Play:** no
 
 **Supported:** no (since August 2014)
 
