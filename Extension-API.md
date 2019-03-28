@@ -24,7 +24,7 @@ Take a look at the [API reference documentation](https://seriesgui.de/api/refere
 
 ## Change log
 
-<a href="https://search.maven.org/#search%7Cga%7C1%7Cseriesguide-api"><img src="https://img.shields.io/maven-central/v/com.uwetrottmann.seriesguide/seriesguide-api.svg?style=flat-square"></a>
+<a href="https://search.maven.org/search?q=seriesguide-api"><img src="https://img.shields.io/maven-central/v/com.uwetrottmann.seriesguide/seriesguide-api.svg?style=flat-square"></a>
 
 #### 2.0.3 (2017-11-30, required as of SeriesGuide 40-beta6)
 - Restored backwards compatibility (SeriesGuide 39 and lower) by sending version when requesting an action.
