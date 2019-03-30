@@ -1,9 +1,9 @@
 ## Android 4.4, 4.3, 4.2, 4.1, 4.0.3
-**Latest version:** 46.2-k (2019-02-22)
+**Latest version:** 46.3-k (2019-03-30)
 
 **Available on Google Play:** yes
 
-[Get the APK](https://github.com/UweTrottmann/SeriesGuide/releases/tag/v46.2-k)
+[Get the APK](https://github.com/UweTrottmann/SeriesGuide/releases/tag/v46.3-k)
 
 ## Android 3.0 and older
 _Since August 2014, SeriesGuide is available through Google Play or Amazon App Store only on Android 4.0.3 (Ice Cream Sandwich) and up. If you are still running Android 3.x (Honeycomb) or 2.3.x (Gingerbread), you can get a limited version of SeriesGuide here by downloading the Android application package (APK) file._
