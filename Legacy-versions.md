@@ -1,7 +1,9 @@
 ## Android 4.4, 4.3, 4.2, 4.1, 4.0.3
-**Latest version:** 46.3-k (2019-03-30)
+**Latest version:** 46.4-k (2019-05-02)
 
 **Available on Google Play:** yes
+
+**Supported:** no (since May 2019)
 
 [Get the APK](https://github.com/UweTrottmann/SeriesGuide/releases/tag/v46.4-k)
 
