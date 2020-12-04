@@ -1,5 +1,5 @@
 ## Android 4.4, 4.3, 4.2, 4.1
-**Latest version:** 46.4-k (2019-05-02)
+**Latest version:** 46.5-k (2020-12-04)
 
 **Available on Google Play:** [yes, get it on Google Play](https://play.google.com/store/apps/details?id=com.battlelancer.seriesguide)
 
