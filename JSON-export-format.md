@@ -55,38 +55,46 @@ When importing, not all but a few required values need to be present. SeriesGuid
 ```
 
 # Lists
-**File name:** sg-lists-export.json
-
 ```
-[  
-  {  
-    "list_id":"firstlist",
-    "name":"First list",
-    "order":1,
-    "items":[  
-      {  
-        "list_item_id":"248741-1-firstlist",
-        "tvdb_id":248741,
-        "type":"show"
-      },
-      {  
-        "list_item_id":"522810-2-firstlist",
-        "tvdb_id":522810,
-        "type":"season"
-      },
-      {  
-        "list_item_id":"4791401-3-firstlist",
-        "tvdb_id":4791401,
-        "type":"episode"
-      }
-    ]
-  },
-  ...
+[
+    {
+        "items": [
+            {
+                "externalId": "62425", // TMDB ID
+                "list_item_id": "62425-4-firstlist",
+                "tvdb_id": 0, // unused
+                "type": "tmdb-show"
+            },
+            // type episode, season and show are legacy items, 
+            // are only displayed if externalId matches a TVDB ID in SeriesGuide library,
+            // so does not work for new shows added to library
+            {
+                "externalId": "5443955",
+                "list_item_id": "5443955-3-firstlist",
+                "tvdb_id": 0,
+                "type": "episode"
+            },
+            {
+                "externalId": "620558",
+                "list_item_id": "620558-2-firstlist",
+                "tvdb_id": 0,
+                "type": "season"
+            },
+            {
+                "externalId": "253491",
+                "list_item_id": "253491-1-firstlist",
+                "tvdb_id": 0,
+                "type": "show"
+            }
+        ],
+        "list_id": "firstlist",
+        "name": "First list",
+        "order": 2
+    }
 ]
 ```
-# Movies
-**File name:** sg-movies-export.json
 
+# Movies
 ```
 [
    {  
