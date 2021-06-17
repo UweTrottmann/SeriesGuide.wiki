@@ -97,19 +97,19 @@ When importing, not all but a few required values need to be present. SeriesGuid
 # Movies
 ```
 [
-   {  
-      "tmdb_id":231576,
-      "imdb_id":"tt2870708",
-      "title":"Wish I Was Here",
-      "overview":"Something, something, dark side.",
-      "poster":"/8b54J6gCM27QodPBoBWAcC9JHnd.jpg", // TMDb poster path
-      "released_utc_ms":1389999600000,
-      "runtime_min":120,
-      "in_collection":false,
-      "in_watchlist":true,
-      "watched":false,
-      "last_updated_ms":1529662832843
-   },
-   ...
+    {
+        "imdb_id": "tt1022603",
+        "in_collection": false,
+        "in_watchlist": false,
+        "last_updated_ms": 1619620588554,
+        "overview": "Some text.",
+        "plays": 1,
+        "poster": "/f9mbM0YMLpYemcWx6o2WeiYQLDP.jpg", // TMDB poster path
+        "released_utc_ms": 1256162400000,
+        "runtime_min": 95,
+        "title": "(500) Days of Summer",
+        "tmdb_id": 19913,
+        "watched": true
+    }
 ]
 ```
