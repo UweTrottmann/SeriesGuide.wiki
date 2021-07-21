@@ -7,6 +7,8 @@
 
 **Supported:** no (since May 2019)
 
+[Get the APK](https://github.com/UweTrottmann/SeriesGuide/releases/tag/v46.5-k)
+
 ## Android 4.0.3
 **Latest version:** 46.4-k (2019-05-02)
 
