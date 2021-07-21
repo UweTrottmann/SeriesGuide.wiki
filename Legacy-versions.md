@@ -1,4 +1,6 @@
 ## Android 4.4, 4.3, 4.2, 4.1
+🚨 Starting **November 2021** this version will no longer be available on Google Play because the used billing solution is no longer supported.
+
 **Latest version:** 46.5-k (2020-12-04)
 
 **Available on Google Play:** [yes, get it on Google Play](https://play.google.com/store/apps/details?id=com.battlelancer.seriesguide)
