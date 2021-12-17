@@ -1,5 +1,5 @@
 ## Android 4.4, 4.3, 4.2, 4.1
-🚨 Starting **November 2021** this version will no longer be available on Google Play because the used billing solution is no longer supported. This version will also stop working in the near future as TheTVDB is plannning to shut down their old API.
+🚨 In the near future this version will no longer be available on Google Play because the used billing solution is no longer supported. This version will also stop working in the near future as TheTVDB is plannning to shut down their old API.
 
 **Latest version:** 46.7-k (2021-09-23)
 
