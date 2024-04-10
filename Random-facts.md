@@ -1,4 +1,10 @@
-**First commit**
+**SeriesGuide was first published to Google Play** on 2010-09-20.
+
+The SeriesGuide code was **originally hosted** on [Google Code](http://code.google.com/).
+
+The **[GitHub repo was created](https://api.github.com/repos/UweTrottmann/SeriesGuide)** on 2011-07-03.
+
+**First commit on GitHub**
 ```
 commit febe4370deac71e9545823b0eb6fe9631ee77fad
 Author: Uwe Trottmann
@@ -25,9 +31,3 @@ Date:   Tue Jul 26 11:55:37 2011 -0400
 
     Add preference toggle for showing only episodes which occur in a season (i.e., are not specials) for the "next" field.
 ```
-
-The SeriesGuide code was **originally hosted** on [Google Code](http://code.google.com/).
-
-The **[GitHub repo was created](https://api.github.com/repos/UweTrottmann/SeriesGuide)** on 2011-07-03.
-
-**First published to Google Play** on 2010-09-20.
