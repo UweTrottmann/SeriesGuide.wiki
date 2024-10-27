@@ -1,1 +1,1 @@
-See https://github.com/UweTrottmann/SeriesGuide/blob/dev/docs/BACKUP_JSON_SCHEMA.md
+See https://github.com/UweTrottmann/SeriesGuide/blob/dev/docs/backup-json-schema.md
