@@ -1,3 +1,3 @@
 **For help, questions or more information visit the [website](https://seriesgui.de).**
 
-View some [random facts](Random-facts) about the project.
+Pages of this Wiki have been moved to the [docs folder in the repo](https://github.com/UweTrottmann/SeriesGuide/tree/dev/docs) itself.
